@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: none; /* Hide default cursor for custom cursor effect */
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  width: 100%;
+  position: relative;
+  cursor: none; /* Hide default cursor on body */
+}
+
+/* Show default cursor on mobile devices where custom cursor doesn't work well */
+@media (max-width: 768px) {
+  *, 
+  body {
+    cursor: auto !important;
+  }
+}
+
+/* Optional: Ensure smooth transitions for interactive elements */
+a, 
+button, 
+[role="button"], 
+.cursor-pointer {
+  transition: all 0.3s ease;
+}
+
+/* Hide custom cursor during loading or when not needed */
+.loading * {
+  cursor: auto !important;
+}
+.parallax {
+  height: 64px; /* Adjust as needed */
+  overflow: hidden;
+}
+
+.scroller {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+}
+
+

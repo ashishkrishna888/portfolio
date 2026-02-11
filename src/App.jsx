@@ -3,12 +3,14 @@ import { useState, useEffect } from "react";
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
+import Education from './components/Education'; // ✅ Added
 import Skills from './components/Skills';
 import Projects from './components/Projects';
+import Achievements from "./components/Achievements";
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Loader from './components/Loader';
-import CustomCursor from './components/CustomCursor'; // Add this import
+import CustomCursor from './components/CustomCursor';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -33,12 +35,14 @@ function App() {
 
   return (
     <div className="App">
-      <CustomCursor /> {/* Add the custom cursor */}
+      <CustomCursor />
       <Header />
       <Hero />
       <About />
+      <Education /> {/* ✅ Newly added section */}
       <Skills />
       <Projects />
+      <Achievements />
       <Contact />
       <Footer />
     </div>

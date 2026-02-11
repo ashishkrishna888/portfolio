@@ -8,7 +8,7 @@ const Projects = () => {
       title: 'AI Bargain Hunter',
       description:
         'An AI-powered shopping assistant that helps users find the best deals on electronics in India. Features include smart search with price filters, stunning glassmorphism UI, real-time deal fetching using PHP and Python, and a dynamic chat interface.',
-      image: '/api/placeholder/600/400', // Replace with actual image path if available
+      image: '/projects/ai-bargain-hunter.png', // Replace with actual image path if available
       technologies: ['HTML', 'PHP', 'Python', 'JavaScript', 'CSS', 'AI', 'Chat UI'],
       liveUrl: 'https://your-aibargainhunter.com', // Replace with actual live URL
       githubUrl: 'https://github.com/ashishkrishna888/AI-Bargain-Hunter' // Replace with actual GitHub URL
@@ -18,7 +18,7 @@ const Projects = () => {
       title: 'Compost Service',
       description:
         'A multi-role online service platform built with HTML, CSS, JavaScript, and PHP. Designed to streamline compost-related services with dedicated interfaces for admin, service providers, and users. Includes service booking, provider management, and responsive design.',
-      image: '/api/placeholder/600/400', // Replace with actual screenshot if available
+      image: '/projects/compost-service.png', // Replace with actual screenshot if available
       technologies: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
       liveUrl: 'https://your-compostservice.com', // Replace with actual live URL
       githubUrl: 'https://github.com/ashishkrishna888/compost-service'
@@ -27,7 +27,7 @@ const Projects = () => {
       title: 'Airlytics AQI Monitor',
       description:
         'A real-time air quality monitoring app built with Vite, TypeScript, and React. It features location-based AQI tracking, pollutant breakdowns, weather conditions, and personalized health recommendations. Designed with shadcn-ui and Tailwind CSS for a sleek, responsive interface.',
-      image: '/api/placeholder/600/400', // Replace with actual screenshot if available
+      image: '/projects/airlytics.png', // Replace with actual screenshot if available
       technologies: [
         'Vite',
         'TypeScript',

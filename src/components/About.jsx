@@ -126,7 +126,7 @@ const About = () => {
                 <div className="absolute -inset-1 bg-gradient-to-r from-accent to-accent-light rounded-2xl blur opacity-40 group-hover:opacity-70 transition duration-500"></div>
 
                 <motion.img
-                  src="/profile.jpeg"
+                  src="/profile1.jpeg"
                   alt="Profile"
                   whileHover={{ scale: 1.05 }}
                   transition={{ type: "spring", stiffness: 200 }}
